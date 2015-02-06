@@ -4,3 +4,7 @@ Check out our [preferred rules](rules)!
 All members should read the rules
 
 https://github.com/deadlyvipers
+
+Welcome to the dojo_rules wiki!
+
+[![Build Status]([travis](https://secure.travis-ci.org/rails/arel.svg?branch=master))]([arel](http://travis-ci.org/rails/arel))
